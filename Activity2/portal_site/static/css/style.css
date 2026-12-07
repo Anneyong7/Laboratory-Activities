@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+header, footer {
+    background-color: #4b5768;
+    color: #ffffff;
+    padding: 16px 24px;
+}
+
+nav a {
+    color: #ffffff;
+    margin-right: 16px;
+    text-decoration: none;
+}
+
+main {
+    padding: 24px;
+}

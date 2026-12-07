@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lounge Dashboard</title>
+</head>
+<body>
+    <h1>Members-Only Lounge Dashboard</h1>
+    <p>Welcome, {{ request.user.username }}.</p>
+    <p><a href="{% url 'logout' %}">Log Out</a></p>
+</body>
+</html>

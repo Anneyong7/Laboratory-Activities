@@ -8,7 +8,16 @@
 
     <form method="post">
         {% csrf_token %}
-        {{ form.as_p }}
+        <p>
+            {{ form.name.label_tag }}
+            {{ form.name }}
+            {{ form.name.errors }}
+        </p>
+        <p>
+            {{ form.message.label_tag }}<br>
+            {{ form.message }}
+            {{ form.message.errors }}
+        </p>
         <button type="submit">Sign</button>
     </form>
 
